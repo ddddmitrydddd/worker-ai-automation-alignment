@@ -1,0 +1,35 @@
+all 843 occupations 104
+worker_mean_z    0.008128
+expert_mean_z    0.178494
+                      0         1
+worker_mean_z -0.079614  0.095870
+expert_mean_z  0.075719  0.281269
+difference p 0.016727734621126433
+2+ ratings 822 occupations 101
+worker_mean_z    0.006632
+expert_mean_z    0.181304
+                      0         1
+worker_mean_z -0.082955  0.096220
+expert_mean_z  0.076363  0.286245
+difference p 0.016040545613451383
+3+ ratings 347 occupations 88
+worker_mean_z   -0.034127
+expert_mean_z    0.278244
+                      0         1
+worker_mean_z -0.214649  0.146394
+expert_mean_z  0.090220  0.466268
+difference p 0.046878950386269526
+exclude top 1% supply 834 occupations 104
+worker_mean_z   -0.032285
+expert_mean_z    0.139554
+                      0         1
+worker_mean_z -0.110276  0.045705
+expert_mean_z  0.052604  0.226505
+difference p 0.014078516051014227
+software only 796 occupations 104
+worker_mean_z    0.010950
+expert_mean_z    0.187984
+                      0         1
+worker_mean_z -0.086173  0.108074
+expert_mean_z  0.075442  0.300526
+difference p 0.02301219760582206

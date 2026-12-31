@@ -1,0 +1,49 @@
+N 843 occupations 104 good coverage 259
+good_tools y unadjusted R2 0.033
+worker_mean_z -0.0274 [-0.129, 0.0743] p 0.59776
+expert_mean_z 0.1926 [0.088, 0.2972] p 0.00030916
+difference 0.21994536541271506 p 0.0011882700980372653
+good_tools y adjusted R2 0.309
+worker_mean_z 0.0081 [-0.0796, 0.0959] p 0.85592
+expert_mean_z 0.1785 [0.0757, 0.2813] p 0.0006642
+difference 0.1703658971543025 p 0.016727734621126433
+good_tools present unadjusted R2 0.026
+worker_mean_z -0.0085 [-0.0472, 0.0302] p 0.66604
+expert_mean_z 0.0751 [0.0413, 0.1089] p 1.3144e-05
+difference 0.08361060329470765 p 0.0011525916602119614
+good_tools present adjusted R2 0.281
+worker_mean_z -0.0105 [-0.0474, 0.0263] p 0.57546
+expert_mean_z 0.046 [0.0083, 0.0837] p 0.016749
+difference 0.05654286600263088 p 0.064205452629716
+good_servers y unadjusted R2 0.033
+worker_mean_z -0.0244 [-0.1242, 0.0754] p 0.63155
+expert_mean_z 0.189 [0.0852, 0.2929] p 0.00035803
+difference 0.21346221625247574 p 0.001446949825113121
+good_servers y adjusted R2 0.311
+worker_mean_z 0.0092 [-0.0767, 0.095] p 0.83423
+expert_mean_z 0.1743 [0.0725, 0.2761] p 0.00078979
+difference 0.16514491734704295 p 0.01826412654544027
+good_servers present unadjusted R2 0.026
+worker_mean_z -0.0085 [-0.0472, 0.0302] p 0.66604
+expert_mean_z 0.0751 [0.0413, 0.1089] p 1.3144e-05
+difference 0.08361060329470765 p 0.0011525916602119614
+good_servers present adjusted R2 0.281
+worker_mean_z -0.0105 [-0.0474, 0.0263] p 0.57546
+expert_mean_z 0.046 [0.0083, 0.0837] p 0.016749
+difference 0.05654286600263088 p 0.064205452629716
+good_partial_tools y unadjusted R2 0.062
+worker_mean_z -0.0042 [-0.1981, 0.1897] p 0.96589
+expert_mean_z 0.4987 [0.315, 0.6825] p 1.0397e-07
+difference 0.5029693874688287 p 0.0002916063976136827
+good_partial_tools y adjusted R2 0.5
+worker_mean_z 0.0242 [-0.1034, 0.1517] p 0.71049
+expert_mean_z 0.3679 [0.2325, 0.5032] p 1.0012e-07
+difference 0.34370508122961535 p 0.000638457045297012
+good_partial_tools present unadjusted R2 0.039
+worker_mean_z 0.0089 [-0.0274, 0.0452] p 0.63031
+expert_mean_z 0.0781 [0.0471, 0.1091] p 7.9437e-07
+difference 0.06920011542602882 p 0.012639662622910405
+good_partial_tools present adjusted R2 0.448
+worker_mean_z -0.0081 [-0.0403, 0.0242] p 0.62368
+expert_mean_z 0.0445 [0.0179, 0.071] p 0.0010307
+difference 0.05253171214147459 p 0.023242465178865468

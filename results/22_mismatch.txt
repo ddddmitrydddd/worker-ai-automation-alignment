@@ -1,0 +1,19 @@
+absolute N 823 thresholds 2.5 3.5 2.5 3.5
+high desire / high capability 93 39 0.419 (0.324, 0.521) mean tools 15.52
+low desire / high capability 43 19 0.442 (0.304, 0.589) mean tools 16.91
+high desire / low capability 21 2 0.095 (0.027, 0.289) mean tools 0.1
+low desire / low capability 32 6 0.188 (0.089, 0.353) mean tools 1.19
+high capability coverage comparison Fisher SignificanceResult(statistic=np.float64(0.9122807017543859), pvalue=np.float64(0.8532245797937067))
+midpoint N 823 thresholds 3 3 3 3
+high desire / high capability 252 90 0.357 (0.301, 0.418) mean tools 7.9
+low desire / high capability 184 68 0.37 (0.303, 0.441) mean tools 11.79
+high desire / low capability 83 11 0.133 (0.076, 0.222) mean tools 0.31
+low desire / low capability 104 22 0.212 (0.144, 0.3) mean tools 1.12
+high capability coverage comparison Fisher SignificanceResult(statistic=np.float64(0.9477124183006536), pvalue=np.float64(0.8402487710486659))
+quartiles N 823 thresholds 2.6 3.4285714285714284 2.75 4.0
+high desire / high capability 57 25 0.439 (0.318, 0.567) mean tools 24.35
+low desire / high capability 33 13 0.394 (0.247, 0.563) mean tools 6.24
+high desire / low capability 44 5 0.114 (0.05, 0.24) mean tools 0.11
+low desire / low capability 65 15 0.231 (0.145, 0.346) mean tools 1.45
+high capability coverage comparison Fisher SignificanceResult(statistic=np.float64(1.2019230769230769), pvalue=np.float64(0.8251087739378979))
+Inclusive absolute thresholds (>=3.5, <=2.5): 36 66

@@ -1,0 +1,36 @@
+WORKBank overlap 844 844
+ATE orphan match IDs 0
+Exact task text matches 844
+
+ all 844
+good_tools coverage 259 median 0.0 max 990
+worker_mean rho -0.0029 p 0.93379 means present/absent 3.025 3.015
+expert_mean rho 0.1701 p 6.6993e-07 means present/absent 3.674 3.365
+good_servers coverage 259 median 0.0 max 863
+worker_mean rho -0.0025 p 0.94168 means present/absent 3.025 3.015
+expert_mean rho 0.1695 p 7.2587e-07 means present/absent 3.674 3.365
+good_partial_tools coverage 671 median 7.0 max 8951
+worker_mean rho 0.0301 p 0.38177 means present/absent 3.033 2.958
+expert_mean rho 0.2513 p 1.2722e-13 means present/absent 3.549 3.114
+
+ 2+ ratings 823
+good_tools coverage 254 median 0.0 max 990
+worker_mean rho -0.0059 p 0.86498 means present/absent 3.026 3.02
+expert_mean rho 0.1735 p 5.477e-07 means present/absent 3.667 3.353
+good_servers coverage 254 median 0.0 max 863
+worker_mean rho -0.0056 p 0.87328 means present/absent 3.026 3.02
+expert_mean rho 0.173 p 5.9549e-07 means present/absent 3.667 3.353
+good_partial_tools coverage 653 median 7.0 max 8951
+worker_mean rho 0.0254 p 0.46701 means present/absent 3.037 2.965
+expert_mean rho 0.2522 p 2.1025e-13 means present/absent 3.537 3.116
+
+ software only 797
+good_tools coverage 259 median 0.0 max 990
+worker_mean rho -0.0127 p 0.72003 means present/absent 3.025 3.027
+expert_mean rho 0.1568 p 8.6551e-06 means present/absent 3.674 3.399
+good_servers coverage 259 median 0.0 max 863
+worker_mean rho -0.0123 p 0.72782 means present/absent 3.025 3.027
+expert_mean rho 0.1562 p 9.3782e-06 means present/absent 3.674 3.399
+good_partial_tools coverage 671 median 8.0 max 8951
+worker_mean rho 0.0119 p 0.73667 means present/absent 3.033 2.988
+expert_mean rho 0.2268 p 9.2828e-11 means present/absent 3.549 3.164

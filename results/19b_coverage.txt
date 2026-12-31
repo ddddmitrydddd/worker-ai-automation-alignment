@@ -1,0 +1,12 @@
+good_tools covered 259 of 844 median positive 3.0 max 990
+worker_mean covered mean 3.0246385532099818 uncovered mean 3.014578816245483 conditional rho -0.07868880913105661
+expert_mean covered mean 3.6737451737451736 uncovered mean 3.3652421652421656 conditional rho 0.15567191822637155
+good_servers covered 259 of 844 median positive 3.0 max 863
+worker_mean covered mean 3.0246385532099818 uncovered mean 3.014578816245483 conditional rho -0.07568741024442668
+expert_mean covered mean 3.6737451737451736 uncovered mean 3.3652421652421656 conditional rho 0.15040118491213378
+good_partial_tools covered 671 of 844 median positive 13.0 max 8951
+worker_mean covered mean 3.0331700010537563 uncovered mean 2.9575313414908786 conditional rho 0.0008034836150212282
+expert_mean covered mean 3.5491803278688523 uncovered mean 3.113680154142582 conditional rho 0.18056262424554712
+covered occupations 87
+bootstrap 95% intervals (worker, expert, difference): [[-0.22477306  0.0006873   0.04738379]
+ [ 0.06536781  0.30388394  0.40178322]]

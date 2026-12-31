@@ -1,0 +1,19 @@
+        definition   outcome                term   n  occupations  estimate    ci_low  ci_high      p_value  r_squared
+        good_tools log_count              worker 843          104  0.008128 -0.079614 0.095870 8.559231e-01   0.309356
+        good_tools log_count              expert 843          104  0.178494  0.075719 0.281269 6.641988e-04   0.309356
+        good_tools log_count expert_minus_worker 843          104  0.170366  0.030808 0.309924 1.672773e-02   0.309356
+        good_tools  presence              worker 843          104 -0.010534 -0.047400 0.026332 5.754636e-01   0.280602
+        good_tools  presence              expert 843          104  0.046009  0.008313 0.083706 1.674920e-02   0.280602
+        good_tools  presence expert_minus_worker 843          104  0.056543 -0.003337 0.116422 6.420545e-02   0.280602
+      good_servers log_count              worker 843          104  0.009165 -0.076673 0.095004 8.342334e-01   0.310937
+      good_servers log_count              expert 843          104  0.174310  0.072521 0.276100 7.897910e-04   0.310937
+      good_servers log_count expert_minus_worker 843          104  0.165145  0.028006 0.302284 1.826413e-02   0.310937
+      good_servers  presence              worker 843          104 -0.010534 -0.047400 0.026332 5.754636e-01   0.280602
+      good_servers  presence              expert 843          104  0.046009  0.008313 0.083706 1.674920e-02   0.280602
+      good_servers  presence expert_minus_worker 843          104  0.056543 -0.003337 0.116422 6.420545e-02   0.280602
+good_partial_tools log_count              worker 843          104  0.024154 -0.103382 0.151689 7.104917e-01   0.500368
+good_partial_tools log_count              expert 843          104  0.367859  0.232500 0.503218 1.001182e-07   0.500368
+good_partial_tools log_count expert_minus_worker 843          104  0.343705  0.146427 0.540983 6.384570e-04   0.500368
+good_partial_tools  presence              worker 843          104 -0.008074 -0.040327 0.024179 6.236783e-01   0.447734
+good_partial_tools  presence              expert 843          104  0.044458  0.017908 0.071007 1.030711e-03   0.447734
+good_partial_tools  presence expert_minus_worker 843          104  0.052532  0.007163 0.097900 2.324247e-02   0.447734

@@ -1,0 +1,16 @@
+Worker rows and raters: 5731 1361
+Expert rows and raters: 2057 53 after exact dedup: 2038
+Unique tools and represented servers: 694411 70927
+Ranks: {1: 694411}
+Quality: {'partial': 591826, 'bad': 84522, 'good': 18058, None: 5}
+Orphan IDs: 0
+Text discrepancies: 13 distinct tasks: 2 in WORKBank: 0
+SOC discrepancies: 0
+WORKBank matches by quality: {'partial': 105031, 'bad': 8316, 'good': 5001}
+Good matches without descriptions: 201
+Distinct task IDs per stratum: {'bad': 5, 'good': 11, 'partial': 9}
+bot screen  F   P  U
+ATE                 
+bad         0   0  5
+good        9  10  1
+partial     0   2  8

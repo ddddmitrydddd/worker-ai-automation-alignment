@@ -1,0 +1,21 @@
+N 844
+                  0.1     0.5      0.9
+match_quality                         
+bad            0.4547  0.5261  0.58900
+good           0.4859  0.5734  0.65463
+partial        0.4703  0.5460  0.61410
+good 0 covered 259 desire -0.003 capability 0.17
+good 0.5 covered 232 desire 0.001 capability 0.161
+good 0.6 covered 137 desire -0.009 capability 0.108
+good 0.7 covered 30 desire -0.008 capability 0.084
+good 0.8 covered 1 desire -0.059 capability -0.02
+good+partial 0 covered 671 desire 0.03 capability 0.251
+good+partial 0.5 covered 587 desire 0.031 capability 0.249
+good+partial 0.6 covered 327 desire -0.017 capability 0.189
+good+partial 0.7 covered 54 desire -0.018 capability 0.104
+good+partial 0.8 covered 3 desire -0.033 capability 0.022
+all 0 covered 678 desire 0.031 capability 0.253
+all 0.5 covered 595 desire 0.03 capability 0.251
+all 0.6 covered 329 desire -0.017 capability 0.186
+all 0.7 covered 54 desire -0.018 capability 0.104
+all 0.8 covered 3 desire -0.033 capability 0.022
