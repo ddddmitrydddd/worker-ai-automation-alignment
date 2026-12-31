@@ -1,0 +1,32 @@
+{
+  "domain_worker_desires.csv": {
+    "url": "https://huggingface.co/datasets/SALT-NLP/WORKBank/resolve/main/worker_data/domain_worker_desires.csv",
+    "sha256": "58e969946a4620bc2f8d1ebed954bfd60daf5798f851df32e79951d2f8b536a2",
+    "candidate_revision_url": "https://huggingface.co/datasets/SALT-NLP/WORKBank/resolve/8d9f94136118fdc6fb225caa98f47e0256235522/worker_data/domain_worker_desires.csv",
+    "size_bytes": 1710131
+  },
+  "expert_ratings_expert_rated_technological_capability.txt": {
+    "url": "https://huggingface.co/datasets/SALT-NLP/WORKBank/resolve/main/expert_ratings/expert_rated_technological_capability.csv",
+    "sha256": "3af00c0c69043cdd0f023fa56f0e076fdd7bb117bed64e046edd234be28197df",
+    "candidate_revision_url": "https://huggingface.co/datasets/SALT-NLP/WORKBank/resolve/8d9f94136118fdc6fb225caa98f47e0256235522/expert_ratings/expert_rated_technological_capability.csv",
+    "size_bytes": 349135
+  },
+  "task_data_task_statement_with_metadata.txt": {
+    "url": "https://huggingface.co/datasets/SALT-NLP/WORKBank/resolve/main/task_data/task_statement_with_metadata.csv",
+    "sha256": "25d67da26125b2c4008c9e9f1590ed4769969f8e19656043bf48be6ef4700d24",
+    "candidate_revision_url": "https://huggingface.co/datasets/SALT-NLP/WORKBank/resolve/8d9f94136118fdc6fb225caa98f47e0256235522/task_data/task_statement_with_metadata.csv",
+    "size_bytes": 553034
+  },
+  "train-00000-of-00001.parquet": {
+    "url": "https://huggingface.co/datasets/CohereLabs/ATE/resolve/main/data/onet_matches/train-00000-of-00001.parquet",
+    "sha256": "c4764b514f64f919fe9782b9e3f48c1e32b4586eddfcb0e6a0a474ff258f80bb",
+    "candidate_revision_url": "https://huggingface.co/datasets/CohereLabs/ATE/resolve/4b567ba98acc6ddf27b2abb9004844581083c5d8/data/onet_matches/train-00000-of-00001.parquet",
+    "size_bytes": 121391476
+  },
+  "ate_tasks.parquet": {
+    "url": "https://huggingface.co/datasets/CohereLabs/ATE/resolve/main/data/tasks/train-00000-of-00001.parquet",
+    "sha256": "2eeca1fbc15167b452454024b338e5f751bdea9477350909e61e7c32315e4f59",
+    "candidate_revision_url": "https://huggingface.co/datasets/CohereLabs/ATE/resolve/4b567ba98acc6ddf27b2abb9004844581083c5d8/data/tasks/train-00000-of-00001.parquet",
+    "size_bytes": 1260395
+  }
+}
